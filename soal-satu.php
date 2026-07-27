@@ -51,7 +51,7 @@
         $string3 = "PHP is old but Good!";
         echo "String: \"$string3\" "; 
         echo "<br>";
-echo str_replace("old but Good!", "old but awesome", $string3);
+        echo str_replace("old but Good!", "old but awesome", $string3);
         // OUTPUT : "PHP is old but awesome"
 
     ?>
