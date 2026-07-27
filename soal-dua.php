@@ -19,7 +19,7 @@
             Kids : "Mike", "Dustin", "Will", "Lucas", "Max", "Eleven" 
             Adults: "Hopper", "Nancy",  "Joyce", "Jonathan", "Murray"
         */
-   $kids = array("Mike", "Dustin", "Will", "Lucas", "Max", "Eleven");
+$kids = array("Mike", "Dustin", "Will", "Lucas", "Max", "Eleven");
 $adults = array("Hopper", "Nancy", "Joyce", "Jonathan", "Murray");
 
 print_r($kids);
@@ -37,10 +37,10 @@ print_r($adults);
     echo "<ol>";
     echo "<li> $kids[0] </li>";
     echo "<li> $kids[1] </li>";
-echo "<li> $kids[2] </li>";
-echo "<li> $kids[3] </li>";
-echo "<li> $kids[4] </li>";
-echo "<li> $kids[5] </li>";
+    echo "<li> $kids[2] </li>";
+    echo "<li> $kids[3] </li>";
+    echo "<li> $kids[4] </li>";
+    echo "<li> $kids[5] </li>";
     // Lanjutkan
 
     echo "</ol>";
@@ -49,9 +49,9 @@ echo "<li> $kids[5] </li>";
     echo "<br>";
     echo "<ol>";
     echo "<li> $adults[0] </li>";
-echo "<li> $adults[2] </li>";
-echo "<li> $adults[3] </li>";
-echo "<li> $adults[4] </li>";
+    echo "<li> $adults[2] </li>";
+    echo "<li> $adults[3] </li>";
+    echo "<li> $adults[4] </li>";
     // Lanjutkan
 
     echo "</ol>";
